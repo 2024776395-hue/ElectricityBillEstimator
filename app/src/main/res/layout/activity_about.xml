@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="8dp">
+
+        <!-- Student photo placeholder -->
+        <ImageView
+            android:id="@+id/imgStudent"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:scaleType="centerCrop"
+            android:src="@mipmap/ic_launcher"
+            android:layout_marginBottom="12dp"/>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Arya Wijaya Mulia Putra Bin Nasarudin"
+            android:textSize="18sp" android:textStyle="bold"
+            android:textColor="@color/text_dark" android:gravity="center"
+            android:layout_marginBottom="4dp"/>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Student ID: 2024776395"
+            android:textColor="@color/text_secondary" android:layout_marginBottom="2dp"/>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Course: ICT602 – Mobile Technology"
+            android:textColor="@color/text_secondary" android:layout_marginBottom="16dp"/>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="© 2026 Arya Wijaya Mulia Putra. All rights reserved."
+            android:textColor="@color/text_secondary"
+            android:textSize="12sp"
+            android:layout_marginBottom="16dp"
+            android:gravity="center"/>
+
+        <!-- Clickable URL -->
+        <TextView
+            android:id="@+id/tvGithubUrl"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🔗 View App on GitHub"
+            android:textColor="@color/primary"
+            android:textStyle="bold"
+            android:textSize="15sp"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- How to use section -->
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="📖 How to Use This App"
+            android:textStyle="bold" android:textSize="16sp"
+            android:textColor="@color/primary"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textColor="@color/text_dark"
+            android:lineSpacingMultiplier="1.5"
+            android:text="1. On the main screen, select your billing month.\n2. Enter the number of kWh used (between 1 and 1000).\n3. Drag the slider to set your rebate percentage (0%–5%).\n4. Tap CALCULATE &amp; SAVE — the bill is calculated and saved automatically.\n5. Tap VIEW BILL HISTORY to see all saved records.\n6. Tap any record in the list to view full details, edit the values, or delete the entry."/>
+    </LinearLayout>
+</ScrollView>
